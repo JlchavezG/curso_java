@@ -263,6 +263,10 @@
         </mxCell>
         <mxCell id="how1hIxtgPH1WZ7bJlLf-27" edge="1" parent="1" source="how1hIxtgPH1WZ7bJlLf-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
           <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="630" />
+              <mxPoint x="500" y="630" />
+            </Array>
             <mxPoint x="500" y="640" as="targetPoint" />
           </mxGeometry>
         </mxCell>
